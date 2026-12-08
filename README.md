@@ -406,6 +406,10 @@ num_processes = max(1, int(cpu_count() * 0.5))
 1. Ensure all dependent external services (LLM API) are accessible
 2. Recommend running on high-performance machines, as processing large amounts of data may take considerable time
 
+## Contributors
+
+Tang Pan, Tang ShiXiang, Pu HuanQi, Fu ChenZhang
+
 ## Acknowledgments
 
 Thanks to the CCF AIOps 2025 Challenge organizing committee for providing high-quality datasets and a good competition environment, offering our team a valuable learning and exchange platform.
